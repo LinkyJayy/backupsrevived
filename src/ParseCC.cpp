@@ -1,6 +1,7 @@
 #include "ParseCC.hpp"
 #include <Geode/DefaultInclude.hpp>
 #include <Geode/utils/file.hpp>
+#include <Geode/cocos/support/zip_support/ZipUtils.h>
 
 using namespace geode::prelude;
 

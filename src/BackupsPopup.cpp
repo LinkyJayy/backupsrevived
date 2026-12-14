@@ -9,6 +9,7 @@
 #include <Geode/binding/CCMenuItemToggler.hpp>
 #include <Geode/binding/FLAlertLayer.hpp>
 #include <Geode/utils/general.hpp>
+#include <Geode/cocos/extensions/GUI/CCControlExtension/CCScale9Sprite.h>
 #include <fmt/chrono.h>
 
 constexpr size_t BACKUPS_PER_PAGE = 10;
